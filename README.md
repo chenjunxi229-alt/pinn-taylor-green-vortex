@@ -90,12 +90,12 @@ Due to space constraints, only the 12 figures from the light budget (x1) are dis
 
 <table>
   <tr>
-    <td align="center"><b>fixed_1_1_1</b><br><img src="results/Light-fixed_1_1_1/Training_Loss_Curve.png" alt="Light fixed_1_1_1 training loss curve" width="100%"></td>
-    <td align="center"><b>fixed_1_10_10</b><br><img src="results/Light-fixed_1_10_10/Training_Loss_Curve.png" alt="Light fixed_1_10_10 training loss curve" width="100%"></td>
+    <td align="center"><b>fixed_1_1_1</b><br><img src="Taylor-Green Vortex PINN/results/Light-fixed_1_1_1/Training_Loss_Curve.png" alt="Light fixed_1_1_1 training loss curve" width="100%"></td>
+    <td align="center"><b>fixed_1_10_10</b><br><img src="Taylor-Green Vortex PINN/results/Light-fixed_1_10_10/Training_Loss_Curve.png" alt="Light fixed_1_10_10 training loss curve" width="100%"></td>
   </tr>
   <tr>
-    <td align="center"><b>fixed_10_1_1</b><br><img src="results/Light-fixed_10_1_1/Training_Loss_Curve.png" alt="Light fixed_10_1_1 training loss curve" width="100%"></td>
-    <td align="center"><b>GradNorm</b><br><img src="results/Light-Grandnorm/Training_Loss_Curve.png" alt="Light GradNorm training loss curve" width="100%"></td>
+    <td align="center"><b>fixed_10_1_1</b><br><img src="Taylor-Green Vortex PINN/results/Light-fixed_10_1_1/Training_Loss_Curve.png" alt="Light fixed_10_1_1 training loss curve" width="100%"></td>
+    <td align="center"><b>GradNorm</b><br><img src="Taylor-Green Vortex PINN/results/Light-Grandnorm/Training_Loss_Curve.png" alt="Light GradNorm training loss curve" width="100%"></td>
   </tr>
 </table>
 
@@ -106,12 +106,12 @@ Since the analytical solution satisfies u(0.5, 0.5, t) = 0 for all t, this time 
 
 <table>
   <tr>
-    <td align="center"><b>fixed_1_1_1</b><br><img src="results/Light-fixed_1_1_1/Time_Series.png" alt="Light fixed_1_1_1 time series" width="100%"></td>
-    <td align="center"><b>fixed_1_10_10</b><br><img src="results/Light-fixed_1_10_10/Time_Series.png" alt="Light fixed_1_10_10 time series" width="100%"></td>
+    <td align="center"><b>fixed_1_1_1</b><br><img src="Taylor-Green Vortex PINN/results/Light-fixed_1_1_1/Time_Series.png" alt="Light fixed_1_1_1 time series" width="100%"></td>
+    <td align="center"><b>fixed_1_10_10</b><br><img src="Taylor-Green Vortex PINN/results/Light-fixed_1_10_10/Time_Series.png" alt="Light fixed_1_10_10 time series" width="100%"></td>
   </tr>
   <tr>
-    <td align="center"><b>fixed_10_1_1</b><br><img src="results/Light-fixed_10_1_1/Time_Series.png" alt="Light fixed_10_1_1 time series" width="100%"></td>
-    <td align="center"><b>GradNorm</b><br><img src="results/Light-Grandnorm/Time_Series.png" alt="Light GradNorm time series" width="100%"></td>
+    <td align="center"><b>fixed_10_1_1</b><br><img src="Taylor-Green Vortex PINN/results/Light-fixed_10_1_1/Time_Series.png" alt="Light fixed_10_1_1 time series" width="100%"></td>
+    <td align="center"><b>GradNorm</b><br><img src="Taylor-Green Vortex PINN/results/Light-Grandnorm/Time_Series.png" alt="Light GradNorm time series" width="100%"></td>
   </tr>
 </table>
 
@@ -120,12 +120,12 @@ Since the analytical solution satisfies u(0.5, 0.5, t) = 0 for all t, this time 
 
 <table>
   <tr>
-    <td align="center"><b>fixed_1_1_1</b><br><img src="results/Light-fixed_1_1_1/Contour.png" alt="Light fixed_1_1_1 contour" width="100%"></td>
-    <td align="center"><b>fixed_1_10_10</b><br><img src="results/Light-fixed_1_10_10/Contour.png" alt="Light fixed_1_10_10 contour" width="100%"></td>
+    <td align="center"><b>fixed_1_1_1</b><br><img src="Taylor-Green Vortex PINN/results/Light-fixed_1_1_1/Contour.png" alt="Light fixed_1_1_1 contour" width="100%"></td>
+    <td align="center"><b>fixed_1_10_10</b><br><img src="Taylor-Green Vortex PINN/results/Light-fixed_1_10_10/Contour.png" alt="Light fixed_1_10_10 contour" width="100%"></td>
   </tr>
   <tr>
-    <td align="center"><b>fixed_10_1_1</b><br><img src="results/Light-fixed_10_1_1/Contour.png" alt="Light fixed_10_1_1 contour" width="100%"></td>
-    <td align="center"><b>GradNorm</b><br><img src="results/Light-Grandnorm/Contour.png" alt="Light GradNorm contour" width="100%"></td>
+    <td align="center"><b>fixed_10_1_1</b><br><img src="Taylor-Green Vortex PINN/results/Light-fixed_10_1_1/Contour.png" alt="Light fixed_10_1_1 contour" width="100%"></td>
+    <td align="center"><b>GradNorm</b><br><img src="Taylor-Green Vortex PINN/results/Light-Grandnorm/Contour.png" alt="Light GradNorm contour" width="100%"></td>
   </tr>
 </table>
 
